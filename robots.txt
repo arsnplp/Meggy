@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arsnplp.github.io/Meggy/sitemap.xml
