@@ -1,0 +1,10 @@
+# Fichiers de travail, jamais publiés
+.DS_Store
+.playwright-mcp/
+/photos/
+
+# Images pas utilisées par le site
+/assets/img/cabine-lotus.webp
+/assets/img/couronne-meggy-beauty.webp
+/assets/img/cabine-massage-arche.webp
+/assets/img/mur-rose.webp
